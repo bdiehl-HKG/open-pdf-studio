@@ -34,7 +34,7 @@ dunce = "1"
 whoami = "1"
 base64 = "0.22"
 open = "5"
-zip = "2"
+zip = "9"
 
 tauri-plugin-deep-link = "2"
 tauri-plugin-single-instance = "2"
@@ -75,13 +75,13 @@ sha1 = { version = "0.10", features = ["oid"] }
 des = { version = "0.8", features = ["zeroize"] }
 rc2 = { version = "0.8", features = ["zeroize"] }
 cbc = { version = "0.1", features = ["alloc", "zeroize"] }
-rsa = "0.9"
+rsa = "0.10"
 # ECDSA-verificatie (handtekeningen en certificaatketens, spec §7.1). 0.13 is de
 # der 0.7-lijn; "pkcs8" levert ook Signature::from_der.
 p256 = { version = "0.13", default-features = false, features = ["ecdsa", "pkcs8"] }
 p384 = { version = "0.13", default-features = false, features = ["ecdsa", "pkcs8"] }
 zeroize = "1"
-rand = "0.8"
+rand = "0.9"
 url = "2"
 urlencoding = "2"
 tokio = { version = "1", features = ["sync", "macros", "rt-multi-thread", "net", "process", "io-util", "time"] }
@@ -97,7 +97,7 @@ axum = "0.8"
 # Direct dep for MCP tool handlers that need to inspect PDF structure (page
 # count, etc). Pinned to match `open-pdf-render`'s transitive version so the
 # resolver picks a single lopdf in Cargo.lock.
-lopdf = "0.34"
+lopdf = "0.42"
 # Begrensd uitpakken van objectstromen bij het lezen van handtekeningen; zelfde
 # versie als die lopdf al gebruikt.
 flate2 = "1"
